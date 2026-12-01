@@ -1,0 +1,202 @@
+{
+  "versi": "1.0",
+  "sumber": "kompilasi mahasiswa (verifikasi ke BPS/Kemendagri)",
+  "provinsi": [
+    {
+      "nama": "Aceh",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sumatera Utara",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sumatera Barat",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Riau",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Jambi",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sumatera Selatan",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Bengkulu",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Lampung",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kep. Bangka Belitung",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kepulauan Riau",
+      "pulau": "Sumatera",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "DKI Jakarta",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "Jawa Barat",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "Jawa Tengah",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "DI Yogyakarta",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "Jawa Timur",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "Banten",
+      "pulau": "Jawa",
+      "kelompok": "Jawa"
+    },
+    {
+      "nama": "Bali",
+      "pulau": "Bali-Nusa Tenggara",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Nusa Tenggara Barat",
+      "pulau": "Bali-Nusa Tenggara",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Nusa Tenggara Timur",
+      "pulau": "Bali-Nusa Tenggara",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kalimantan Barat",
+      "pulau": "Kalimantan",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kalimantan Tengah",
+      "pulau": "Kalimantan",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kalimantan Selatan",
+      "pulau": "Kalimantan",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kalimantan Timur",
+      "pulau": "Kalimantan",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Kalimantan Utara",
+      "pulau": "Kalimantan",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sulawesi Utara",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sulawesi Tengah",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sulawesi Selatan",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sulawesi Tenggara",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Gorontalo",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Sulawesi Barat",
+      "pulau": "Sulawesi",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Maluku",
+      "pulau": "Maluku",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Maluku Utara",
+      "pulau": "Maluku",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua Barat",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua Barat Daya",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua Selatan",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua Tengah",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    },
+    {
+      "nama": "Papua Pegunungan",
+      "pulau": "Papua",
+      "kelompok": "Luar Jawa"
+    }
+  ],
+  "aturan_klasifikasi": {
+    "Intra-Kota": "provinsi penjual = provinsi pembeli",
+    "Antar-Kota Satu Pulau": "pulau penjual = pulau pembeli, provinsi berbeda",
+    "Antar-Pulau Jawa-Luar Jawa": "pulau penjual <> pulau pembeli",
+    "Wilayah Tertinggal / 3T": "tujuan wilayah 3T (level kabupaten, tidak dapat diverifikasi di level provinsi)"
+  }
+}
